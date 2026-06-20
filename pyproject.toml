@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polybot"
+version = "0.1.0"
+description = "Polymarket CLOB trading bot"
+requires-python = ">=3.9"
+dependencies = [
+    "py-clob-client>=0.17",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+polybot = "polybot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["polybot*"]
